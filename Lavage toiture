@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lavage Toiture Pro</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; color:#333; }
+    header { background:#1e3a5f; color:white; padding:20px; text-align:center; }
+    nav { background:#16324a; padding:10px; text-align:center; }
+    nav a { color:white; margin:0 10px; text-decoration:none; }
+    section { padding:40px 20px; max-width:1000px; margin:auto; }
+    .hero { background:#f4f4f4; text-align:center; }
+    .btn { background:#1e3a5f; color:white; padding:10px 20px; text-decoration:none; display:inline-block; margin-top:10px; }
+    .services { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    .card { border:1px solid #ddd; padding:20px; border-radius:10px; }
+    footer { background:#1e3a5f; color:white; text-align:center; padding:20px; }
+  </style>
+</head>
+<body><header>
+  <h1>Lavage Toiture Pro</h1>
+  <p>Nettoyage & traitement de toiture</p>
+</header><nav>
+  <a href="#services">Services</a>
+  <a href="#about">À propos</a>
+  <a href="#contact">Contact</a>
+</nav><section class="hero">
+  <h2>Redonnez vie à votre toiture</h2>
+  <p>Démoussage, nettoyage et protection longue durée</p>
+  <a href="#contact" class="btn">Demander un devis</a>
+</section><section id="services">
+  <h2>Nos services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Démoussage</h3>
+      <p>Élimination des mousses et lichens.</p>
+    </div>
+    <div class="card">
+      <h3>Nettoyage haute pression</h3>
+      <p>Nettoyage efficace sans abîmer les tuiles.</p>
+    </div>
+    <div class="card">
+      <h3>Traitement hydrofuge</h3>
+      <p>Protection contre l'humidité et la saleté.</p>
+    </div>
+  </div>
+</section><section id="about">
+  <h2>À propos</h2>
+  <p>Entreprise spécialisée dans l'entretien de toiture. Intervention rapide et devis gratuit.</p>
+</section><section id="contact">
+  <h2>Contact</h2>
+  <p>Téléphone : 06 00 00 00 00</p>
+  <p>Email : contact@lavage-toiture.fr</p>
+</section><footer>
+  <p>© 2026 Lavage Toiture Pro</p>
+</footer></body>
+</html>
